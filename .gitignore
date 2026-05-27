@@ -1,3 +1,4 @@
 debug.log
-temp.tmp
+*.tmp
 temp.txt
+.DS_Store
